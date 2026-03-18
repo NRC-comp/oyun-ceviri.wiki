@@ -27,7 +27,7 @@ TODO: Buraya konuyla alâkalı bir örnek koy
 ## Unity
 
 ## Godot
-Toolu buraya [tıklayarak](https://github.com/DmitriySalnikov/GodotPCKExplorer) indirebilirsiniz
+Toolu buraya [Godot PCK Explorer](https://github.com/DmitriySalnikov/GodotPCKExplorer) indirebilirsiniz
 
 <img width="797" height="481" alt="image" src="https://github.com/user-attachments/assets/a19c4733-636b-4d8e-8650-1ed25ab0d260" />
 
