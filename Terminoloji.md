@@ -1,0 +1,1 @@
+İsimsiz Formatlar: JPEG, PNG veya BMP gibi genel geçer resim formatlarından olmayan, çoğunlukla bir motora, konsola ya da firmaya özel olan formatlar
