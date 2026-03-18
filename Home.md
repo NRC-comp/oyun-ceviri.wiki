@@ -92,7 +92,7 @@ Bu kılavuzun içermesi gereken bazı parçalar şunlardır:
 
 <summary>Örneğin</summary>
 
-```
+``` Markdown
 Çıkartma:
 [Oyun çeviri wikisindeki yönelgeler](https://github.com/NRC-comp/oyun-ceviri/wiki/Spesifik-formatlar)
 
