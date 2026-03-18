@@ -12,8 +12,30 @@ Oyun çevirisi başlıca şu adımlardan oluşur:
 
 ## Oyun/Platformun modlanabilirlik imkânları
 
-Bu çoğunlukla çeviri yapmanızı ciddi mânada imkansız kılabilecek tek etken budur.
+Bu çoğunlukla çeviri yapmanızı ciddi mânada imkansız kılabilecek tek etken budur. Bu konunun filtre grafiği şu şekildedir
 
+```mermaid
+stateDiagram
+    [*] --> online
+    online--> Bırak: Evet
+    online: Oyun Online mı?
+
+    encrypt: Oyun Şifrelenmiş mi?
+    online --> encrypt : Hayır
+    encrypt --> Bırak: Evet
+    encrypt --> modable: Hayır
+
+    modable: Oyun Yapımcısı modlanmasına izin veriyor mu?
+    modable --> Bırak: Hayır
+    modable --> requirement: Evet
+
+    requirement: Oyunu çevirebilecek bir ekibe ve kapasiteye sahip misin?
+    requirement --> Bırak: Hayır
+    requirement --> good: Evet
+
+    good: Başla öyleyse
+    good --> [*]
+```
 
 ## Oyunun büyüklüğü
 
