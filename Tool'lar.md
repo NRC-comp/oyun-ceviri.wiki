@@ -20,45 +20,45 @@ TODO: Buraya konuyla alâkalı bir örnek koy
 
 [ImageHeat](https://github.com/bartlomiejduda/ImageHeat/): Var olmuş *neredeyse* tüm şifrelenmemiş resim formatlarını açabilen o program
 
-Oyun motorlarına özgü tool stack'ler:
+# Oyun motorlarına özgü tool stack'ler:
 
-# Unreal Engine
+## Unreal Engine
 
-# Unity
+## Unity
 
-# Godot
+## Godot
 
 Platformlara özgü tool stack'ler:
 
-Nintendon't 
+# Nintendon't 
 
-# NES
+## NES
 
-# SNES
+## SNES
 
-# N64
+## N64
 
-# GAMECUBE
+## GAMECUBE
 
-# Wii
+## Wii
 
-# Wii U
+## Wii U
 
-# GameBoy / GameBoy Color
+## GameBoy / GameBoy Color
 
-# GameBoy Advance
+## GameBoy Advance
 
-# NDS
+## NDS
 
-## .nds dosyaları
+### .nds dosyaları
 
 Tüm işlemleri [NDSFactory](https://github.com/Luca1991/NDSFactory) ile yapabilmekteyiz.
 
-### Çıkartma
+#### Çıkartma
 
 .nds dosyasını yükleyip aşağıdaki "Extract Everything" ile çıkartın. Sonra FatTools bölmesinden gerekli üç dosyayı seçerek(az önce çıkarttığınız klasördeler) "Extract FAT Data!" tuşuna tıklayıp klasörü(Buraya fazladan dosya eklemeyin sadece bulunan dosyaları değiştirin. Bundan sonra bu klasörden "FAT" diye bahsedilecek) seçiniz.
 
-### Patch'leme/Paketleme
+#### Patch'leme/Paketleme
 
 Çeviri işlemi bittikten sonra "FAT Patcher" menüsü üzerinden üzerine yazmak istediğiniz fat_data.bin dosyasını seçin ve "New FAT Files Addr" kısmına FAT klasörünüzün adını yazın, gerekliyse Original fat adresini de girin ve patch'i apply'layın.
 
@@ -68,40 +68,42 @@ NDS dosyasını oluşturmak için Packer bölmesinden gerekli dosyaları(Unpacke
 
 
 
-# 3DS
+## 3DS
 
-# Switch
+## Switch
 
-PlayStation
+# PlayStation
 
-# PS One
+## PS One
 
-# PS2
+## PS2
 
-# PS3
+## PS3
 
-# PS Portable
+## PS Portable
 
-# PS Vita
+## PS Vita
 
-Sega
+# Sega
 
-# Master System
+## Master System
 
-# Genesis
+## Genesis
 
-# 32X
+## 32X
 
-# CD System
+## CD System
 
-# Saturn
+## Saturn
 
-# Dreamcast
+## Dreamcast
 
-# GameGear
+## GameGear
 
-XBOX
+# XBOX
 
-# Original
+## Original
 
-# 360
+## 360
+
+# Kendi Tool'unu yazmak
