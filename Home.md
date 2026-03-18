@@ -1,10 +1,19 @@
 Oyun çevirisi başlıca şu adımlardan oluşur:
-1. [Çevirilecek oyunun bulunması](#Oyunun-bulunması) 
-2. [Çeviri için gerekli tool'ların bulunması](#tool-anchor)
-3. Oyunun çevirilecek parçalarının çıkartılması
-4. Önceki adımlara göre bir çeviri kılavuzunun oluşturulması
-5. Oyunun çevrilmesi
-6. Çeviri modunun paketlenmesi ve dağıtımı
+1.
+2. [Çevirilecek oyunun bulunması](#Oyunun-bulunması) 
+3. [Çeviri için gerekli tool'ların bulunması](#tool-anchor)
+4. Oyunun çevirilecek parçalarının çıkartılması
+5. Önceki adımlara göre bir çeviri kılavuzunun oluşturulması
+6. Oyunun çevrilmesi
+7. Çeviri modunun paketlenmesi ve dağıtımı
+
+# Gereksinimler
+- Bilgisayarın nasıl çalıştığını bilmek
+- Dosya formatlarına hakimiyet
+- Çevireceğiniz oyunun ana diline bağlı olarak bir yabancı dil(örn: İngilizce veya Japonca)
+- Eh yani bir Türkçe bilgisi(ihtiyaç[yaşam için])
+- Oyunun dosya ve metinlerdeki değişken isimlerinin yapılarını değiştirmeyecek kadar beyin
+- Yeni bir şeyler öğrenmeye açıklık
 
 # Oyunun bulunması
 
@@ -50,7 +59,7 @@ stateDiagram
 # Çeviri için gerekli tool<sup>[1](#Alt-notlar)</sup>'ların sağlanması
 <a name="tool-anchor"></a>
 
-Bunun için Wikinin [Tool'lar](Tool'lar) kısmına bakın
+Bunun için Wikinin [Tool'lar](Tool'lar) kısmına bakın. Eğer orada aradığınız tool'ları bulamazsanız [kendi Tool](Tool'lar#kendi-toolunu-yazmak) bölümüne bakın. Biraz yazılım bilgisi gerektirmekte olsa da bu tür işlerde çok fazla ihtiyacınız olacağı için yavaş yavaş bu işi öğrenmenizi şiddetle öneririm.
 
 # Alt notlar
 
