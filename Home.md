@@ -25,6 +25,8 @@ Wiki'nin ana sayfansını tamamen okumanızı öneririz.
 
 Bu wiki'de bir oyunun nasıl çevirileceğine dair elimizden geldiğince bilgi vermeye çalışacağız. Her türlü Contribution'a açığız. Kendi tool'larınızı bu wikiyle paylaşmayı unutmayın. 
 
+Yan içindekiler kısmında da görebileceğiniz gibi Formatlar bölümü ikiye ayrılmaktadır: [Genel-geçer formatlar](Genel-geçer-formatlar) ve [Spesifik formatlar](Spesifik-formatlar). Genel-Geçer formatlar bir motora ya da platforma özel 
+
 # Oyunun bulunması
 
 Çevireceğiniz oyunun seçerken bazı şeylere dikkat etmelisiniz, bunlar başlıca:
@@ -69,7 +71,7 @@ stateDiagram
 # Çeviri için gerekli tool<sup>[1](#Alt-notlar)</sup>'ların sağlanması
 <a name="tool-anchor"></a>
 
-Bunun için Wikinin [Tool'lar](Tool'lar) kısmına bakın. Eğer orada aradığınız tool'ları bulamazsanız [kendi Tool](Tool'lar#kendi-toolunu-yazmak) bölümüne bakın. Biraz yazılım bilgisi gerektirmekte olsa da bu tür işlerde çok fazla ihtiyacınız olacağı için yavaş yavaş bu işi öğrenmenizi şiddetle öneririm.
+Bunun için Wikinin [Tool'lar](Genel-geçer-formatlar) kısmına bakın. Eğer orada aradığınız tool'ları bulamazsanız [kendi Tool](Assetler#kendi-toolunu-yazmak) bölümüne bakın. Biraz yazılım bilgisi gerektirmekte olsa da bu tür işlerde çok fazla ihtiyacınız olacağı için yavaş yavaş bu işi öğrenmenizi şiddetle öneririm.
 
 # Oyunun çevirilecek parçalarının çıkartılması
 
