@@ -25,7 +25,7 @@ Wiki'nin ana sayfansını tamamen okumanızı öneririz.
 
 Bu wiki'de bir oyunun nasıl çevirileceğine dair elimizden geldiğince bilgi vermeye çalışacağız. Her türlü Contribution'a açığız. Kendi tool'larınızı bu wikiyle paylaşmayı unutmayın. 
 
-Yan içindekiler kısmında da görebileceğiniz gibi Formatlar bölümü ikiye ayrılmaktadır: [Genel-geçer formatlar](Genel-geçer-formatlar) ve [Spesifik formatlar](Spesifik-formatlar). Genel-Geçer formatlar bir motora ya da platforma özel 
+Yan içindekiler kısmında da görebileceğiniz gibi Formatlar bölümü ikiye ayrılmaktadır: [Genel-geçer formatlar](Genel-geçer-formatlar) ve [Spesifik formatlar](Spesifik-formatlar). Genel-Geçer formatlar bir motora ya da platforma özel formatlara özgü tool'lar içerirken Spesifik tool'ları/[format yapılarını](Terminoloji#format-yapıları) belirli bir geliştiricinin veya tek bir oynuna/oyunlarına özgü tool'ları/format yapılarını içerir. Eğer çeviri yapmak istediğiniz oyun bazı bilmediğiniz formatları içeriyorsa bu iki sayfayı kontrol etmenizi şiddetle öneririz.
 
 # Oyunun bulunması
 
