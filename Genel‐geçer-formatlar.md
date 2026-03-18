@@ -119,5 +119,3 @@ NDS dosyasını oluşturmak için Packer bölmesinden gerekli dosyaları(Unpacke
 ## Original
 
 ## 360
-
-# Kendi Tool'unu yazmak
