@@ -5,7 +5,7 @@ Oyun çevirisi başlıca şu adımlardan oluşur:
 - [Çeviri için gerekli tool'ların bulunması](#tool-anchor)
 - [Oyunun çevirilecek parçalarının çıkartılması](#oyunun-çevirilecek-parçalarının-çıkartılması)
 - [Oyun fontlarının Türkçe diline uydurulması](#font-anchor)
-- Önceki adımlara göre bir çeviri kılavuzunun oluşturulması
+- [Önceki adımlara göre bir çeviri kılavuzunun oluşturulması](Önceki-adımlara-göre-bir-çeviri-kılavuzunun-oluşturulması)
 - Oyunun çevrilmesi
 - Çeviri modunun paketlenmesi ve dağıtımı
 
@@ -81,6 +81,48 @@ Bunun için Wikinin [Tool'lar](Genel-geçer-formatlar) kısmına bakın. Eğer o
 Çoğunlukla oyunlarda fontlar [BitMap](Terminoloji#Bitmap)'ler şeklinde barındırılmaktadır. Çoğunlukla Türkçe karakter eklemek için sadece bu görsellerdeki görünüşlerini değiştiririz. Bu dosyalarda çoğunlukla Avrupa dillerinden gelme bazı karakterler bulunmaktadır. Bu karakterleri Türkçe karakterlerle(ğ, ı, ş) değiştirip, oyunu paketlerken metinlerdeki Türkçe karakterleri fontta değiştirdiğiniz Avrupa karakterleriyle değiştirerek oyunda Türkçe karakterleri elde edebilirsiniz. Daha detaylı ve örneklerle açıklamalar için [Assetler](Assetler) sayfasına bakın.
 
 <img width="256" height="256" alt="resim" src="https://github.com/user-attachments/assets/a4327136-94a9-4af7-b522-9d7e13b3e009" />
+
+# Önceki adımlara göre bir çeviri kılavuzunun oluşturulması
+
+Bu kılavuzun içermesi gereken bazı parçalar şunlardır:
+- Oyun dosyalarının nasıl çıkartıldığını, paketlendiğini adım adım anlatan bir yönelge
+- Oyunun çevirisinin yapılacağı ortamın(kod editörü, poedit veya crowdin gibi çeviri sistemlerinin) herkesin kolayca anlayabileceği basit bir kullanım yönelgesi
+- Oyunda geçen Karakterlerin, yerlerin, eşyaların isimlerinin bir sözlüğü veya nasıl çevirileceğine dair yönelgeler. 
+<details>
+
+<summary>Örneğin</summary>
+
+```
+Çıkartma:
+[Oyun çeviri wikisindeki yönelgeler](https://github.com/NRC-comp/oyun-ceviri/wiki/Spesifik-formatlar)
+
+Paketleme:
+[PS2 Disc Patcher](https://www.psx-place.com/resources/psx-ps2-disc-patcher.1156/)
+
+Çeviri ortamı:
+VSCode go brr... json dosylarını uygulamada aç ve çevrilecek metinleri çevir
+
+İsimler:
+ Karakterler:
+    Sakuya Shiomi: Şiomi Sakuya 
+    Yukari Takeba: Takeba Yukari
+    ...
+
+ Yerler:
+   Tatsumi Port Island: Tatsumi Liman Adası
+   Paulownia Mall: Paulovniya AVM
+   Port Island Station: Liman Adası İstasyonu
+   Iwatodai Station: İwatodai İstasyonu
+   Tartarus: Tartarus
+   Abyss of Time: Hiçliğin Vakti
+    
+ Özel isimler:
+    S.E.E.S: Ö.M.İ.B
+    Velvet Room: Kadife oda
+    ...
+
+```
+</details>
 
 # Alt notlar
 
