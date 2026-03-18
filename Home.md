@@ -1,6 +1,6 @@
 Oyun çevirisi başlıca şu adımlardan oluşur:
 1. [Çevirilecek oyunun bulunması](#Oyunun-bulunması) 
-2. Çeviri için gerekli tool<sup>[1](#Alt-notlar)</sup>'ların bulunması
+2. [Çeviri için gerekli tool'ların bulunması](#tool-anchor)
 3. Oyunun çevirilecek parçalarının çıkartılması
 4. Önceki adımlara göre bir çeviri kılavuzunun oluşturulması
 5. Oyunun çevrilmesi
@@ -12,7 +12,7 @@ Oyun çevirisi başlıca şu adımlardan oluşur:
 
 ## Oyun/Platformun modlanabilirlik imkânları
 
-Bu çoğunlukla çeviri yapmanızı ciddi mânada imkansız kılabilecek tek etken budur. Bu konunun filtre grafiği şu şekildedir
+Çoğunlukla çeviri yapmanızı ciddi mânada imkansız kılabilecek tek etken budur. Bu konunun filtre grafiği şu şekildedir
 
 ```mermaid
 stateDiagram
@@ -20,18 +20,24 @@ stateDiagram
     online--> Bırak: Evet
     online: Oyun Online mı?
 
+    turkish: Oyunun herhangi bir şekilde çevirmek istediğiniz dilde çevirisi var mı?
+    online --> turkish: Hayır
+    turkish --> Bırak: Evet
+
     encrypt: Oyun Şifrelenmiş mi?
-    online --> encrypt : Hayır
+    turkish --> encrypt : Hayır
     encrypt --> Bırak: Evet
     encrypt --> modable: Hayır
 
-    modable: Oyun Yapımcısı modlanmasına izin veriyor mu?
+    modable: Oyun Yapımcısı ve platform oyunun modlanmasına izin veriyor mu?
     modable --> Bırak: Hayır
     modable --> requirement: Evet
 
     requirement: Oyunu çevirebilecek bir ekibe ve kapasiteye sahip misin?
     requirement --> Bırak: Hayır
     requirement --> good: Evet
+
+    Bırak: Sana başka oyun mu yok
 
     good: Başla öyleyse
     good --> [*]
@@ -41,7 +47,10 @@ stateDiagram
 
 Çevireceğiniz oyunun ekibinizce bitirebileceğiniz ve en azından %90'ını çevirebileceğiniz bir büyüklükte olmalıdır. Yoksa bu hem akıl sağlığınıza hem de vaktinize mâl olacaktır. Örneğin tek bir kişinin Baldur's Gate gibi sadece diyaloglarının 237 saat olduğu bir oyunu bir iki kişinin çevirmesi proje bâbında imkansızdır. Bu yüzden kendi çeviri becerilerinizi ve ekibinizi göz önünde bulundurarak projelerinizi seçiniz. 
 
-## Çevirinin zorluğu 
+# Çeviri için gerekli tool<sup>[1](#Alt-notlar)</sup>'ların sağlanması
+<a name="tool-anchor"></a>
+
+Bunun için Wikinin [Tool'lar](Tool'lar) kısmına bakın
 
 # Alt notlar
 
