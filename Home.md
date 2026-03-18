@@ -6,8 +6,8 @@ Oyun çevirisi başlıca şu adımlardan oluşur:
 - [Oyunun çevirilecek parçalarının çıkartılması](#oyunun-çevirilecek-parçalarının-çıkartılması)
 - [Oyun fontlarının Türkçe diline uydurulması](#font-anchor)
 - [Önceki adımlara göre bir çeviri kılavuzunun oluşturulması](Önceki-adımlara-göre-bir-çeviri-kılavuzunun-oluşturulması)
-- Oyunun çevrilmesi
-- Çeviri modunun paketlenmesi ve dağıtımı
+- [Oyunun çevrilmesi](oyunun-çevrilmesi)
+- [Çeviri modunun paketlenmesi ve dağıtımı](Çeviri-modunun-paketlenmesi-ve-dağıtımı)
 
 # Gereksinimler
 - Okuma-yazma bilmek(Günümüz çağında önemli<sub>M.Ö 3.500</sub>)
@@ -87,12 +87,19 @@ Bunun için Wikinin [Tool'lar](Genel-geçer-formatlar) kısmına bakın. Eğer o
 Bu kılavuzun içermesi gereken bazı parçalar şunlardır:
 - Oyun dosyalarının nasıl çıkartıldığını, paketlendiğini adım adım anlatan bir yönelge
 - Oyunun çevirisinin yapılacağı ortamın(kod editörü, poedit veya crowdin gibi çeviri sistemlerinin) herkesin kolayca anlayabileceği basit bir kullanım yönelgesi
+- Çeviri yapılırken nelere dikkat edilmesi gerektiğine dair uyarılar
 - Oyunda geçen Karakterlerin, yerlerin, eşyaların isimlerinin bir sözlüğü veya nasıl çevirileceğine dair yönelgeler. 
 <details>
 
 <summary>Örneğin</summary>
 
 ``` Markdown
+Çeviri yaparken:
+Dosyalardaki {}, [] karakterlerine, ID, index, attributes içeriklerine dokunmayın!!! Sadece text'ten sonraki [] içindeki metinleri düzenleyin.
+Metin içindeki {} karakterleri içindeki hiçbir şeye dokunmayın!!! Sadece yerini aynı diyalog içinde değiştirin!! Yoksa oyun bozulur!
+\ karakterlerini silmeyin hatta yerini bile değiştirmemeye çalışın! metnin satır atlamasını sağlar!
+Eğer ing metin 3 satırsa ve tr 2 satırsa ekstradan satır "" şeklinde bile olsa kalsın! SİLMEYİN!
+
 Çıkartma:
 [Oyun çeviri wikisindeki yönelgeler](https://github.com/NRC-comp/oyun-ceviri/wiki/Spesifik-formatlar)
 
@@ -123,6 +130,20 @@ VSCode go brr... json dosylarını uygulamada aç ve çevrilecek metinleri çevi
 
 ```
 </details>
+
+# Oyunun çevrilmesi
+
+Oyunun metin metin çevrilmesi aralarındaki en kaba kuvvet işlemdir. Her insanın beyni farklı yapıda dili işlediği için bu konuda fazla bir söyleyemeyiz ama hiç yoktan dil bilginizi güçlendirmek için [Dil öğrenim kaynaklarındaki](Dil-öğrenim-kaynakları) içeriklere bakabilirsiniz. Çoğunlukla oyun çevirirken ihtiyaç duyacağınız dil kaynaklarını koymaya çalıştık ama bu konuda uzman olmadığımızı hatırlatmak isteriz.
+
+# Çeviri modunun paketlenmesi ve dağıtımı
+
+Modunuzun herkes tarafından kurulabilir olması önemlidir. Gerekirse .exe/.bat/.sh benzeri dosyalar kullanarak kurulum işlemini kolaylaştırmak ne kadar efektif olsa da insanlar içinde virüs olma ihtimali karşısında kurmaktan da vazgeçebilirler. O yüzden gerekmedikçe bu tür bir roundabout'a hiç başvurmadan direkt dosyaların Oyunun içindeki X klasörüne kopyalanmasıyla kurulabilen çeviriler yapmaya çalışalım.
+
+Çevirinin modunun içinde ve indirme sitesinde modun nasıl kurulacağına dair adımların mutlaka yazılması gerektir. Amacımız daha çok insanın erişebilmesidir, daha da zor erişebilmesi değil
+
+Çevirinizin erişilebilir olduğundan emin olmak, Türkiye gibi internet içi topluluklaşmanın(örn: tek bir siteden bütün oyun çeviri grupları ve çevirdikleri oyunlara yönlendiren bir platformun) olmadığı bir ülkede kendi eserinizi öne çıkarmak gerçekten çok zor. Ne kadar bunu kolaylaştırmak için [GameBanana](https://gamebanana.com/) gibi global kaynaklara yükleseniz de veya forumlarda öz-reklamınızı yapsanız da oyuncular sizi bulamayabilir. Bunun farkında olmalısınız. Tabii Steam'de mod desteği olan bir oyunsa biraz daha şanslı olsanız da çevirilerinizi olabildiğince çok yerden paylaşmanızı öneririm.
+
+Günümüzde Steam'in, çoğu platform'un ve hatta emülatörlerin bile mod desteği bulunmakta, bu tür yerlerde mod paylaşmak güzel bir şey ama oyunu farklı platformlardan(epic gibi) oynamak da isteyecektir. Bu insanların tercihlerine saygı duyarak onların da erişebileceği şekilde modu paylaşmayı düşünebilirsiniz(ya da düşünmeyedebilirsiniz, size bağlı). 
 
 # Alt notlar
 
