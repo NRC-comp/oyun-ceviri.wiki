@@ -27,6 +27,20 @@ TODO: Buraya konuyla alâkalı bir örnek koy
 ## Unity
 
 ## Godot
+Toolu buraya [tıklayarak](https://github.com/DmitriySalnikov/GodotPCKExplorer) indirebilirsiniz
+
+<img width="797" height="481" alt="image" src="https://github.com/user-attachments/assets/a19c4733-636b-4d8e-8650-1ed25ab0d260" />
+
+Uygulamanın gui böyle gözükmektedir
+
+File kısmından bir dosya açtıktan sonra veya dosyayı uygulama penceresine sürükle bırak yaptıktan sonra `Extract` ile dosyanın içeriği çıkarılır.
+Ve hangi değişiklik yapılacaksa yapılır ondan sonra bu dosyayı geri paketlemek gerekir bunun içinde File kısmından pack or Embed seçilir
+
+<img width="852" height="473" alt="image" src="https://github.com/user-attachments/assets/dc25d918-a336-477c-a942-489fde2ab851" />
+
+buradan pack tıklarsanız geri paketleyecektir ama önemli bir sorun vardır buda oyunun hangi godot sürümü ile yapıldığını bilmeniz lazım yoksa çeviriniz çalışmaz onun için bir sürü deneme yanılma yapmanınız gerekebilir
+
+
 
 Platformlara özgü tool stack'ler:
 
