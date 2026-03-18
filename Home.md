@@ -39,6 +39,8 @@ stateDiagram
 
 ## Oyunun büyüklüğü
 
+Çevireceğiniz oyunun ekibinizce bitirebileceğiniz ve en azından %90'ını çevirebileceğiniz bir büyüklükte olmalıdır. Yoksa bu hem akıl sağlığınıza hem de vaktinize mâl olacaktır. Örneğin tek bir kişinin Baldur's Gate gibi sadece diyaloglarının 237 saat olduğu bir oyunu bir iki kişinin çevirmesi proje bâbında imkansızdır. Bu yüzden kendi çeviri becerilerinizi ve ekibinizi göz önünde bulundurarak projelerinizi seçiniz. 
+
 ## Çevirinin zorluğu 
 
 # Alt notlar
