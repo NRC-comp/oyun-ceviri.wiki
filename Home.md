@@ -1,19 +1,29 @@
 Oyun çevirisi başlıca şu adımlardan oluşur:
-1.
-2. [Çevirilecek oyunun bulunması](#Oyunun-bulunması) 
-3. [Çeviri için gerekli tool'ların bulunması](#tool-anchor)
-4. Oyunun çevirilecek parçalarının çıkartılması
-5. Önceki adımlara göre bir çeviri kılavuzunun oluşturulması
-6. Oyunun çevrilmesi
-7. Çeviri modunun paketlenmesi ve dağıtımı
+- [Gereksinimler](#Gereksinimler)
+- [Giriş](#Giriş)
+- [Çevirilecek oyunun bulunması](#Oyunun-bulunması) 
+- [Çeviri için gerekli tool'ların bulunması](#tool-anchor)
+- [Oyunun çevirilecek parçalarının çıkartılması](#oyunun-çevirilecek-parçalarının-çıkartılması)
+- [Oyun fontlarının Türkçe diline uydurulması](#font-anchor)
+- Önceki adımlara göre bir çeviri kılavuzunun oluşturulması
+- Oyunun çevrilmesi
+- Çeviri modunun paketlenmesi ve dağıtımı
 
 # Gereksinimler
+- Okuma-yazma bilmek(Günümüz çağında önemli<sub>M.Ö 3.500</sub>)
 - Bilgisayarın nasıl çalıştığını bilmek
 - Dosya formatlarına hakimiyet
 - Çevireceğiniz oyunun ana diline bağlı olarak bir yabancı dil(örn: İngilizce veya Japonca)
 - Eh yani bir Türkçe bilgisi(ihtiyaç[yaşam için])
 - Oyunun dosya ve metinlerdeki değişken isimlerinin yapılarını değiştirmeyecek kadar beyin
 - Yeni bir şeyler öğrenmeye açıklık
+- (Opsiyonel) Python veya herhangi bir yazılım dili bilgisi
+
+# Giriş
+
+Wiki'nin ana sayfansını tamamen okumanızı öneririz.
+
+Bu wiki'de bir oyunun nasıl çevirileceğine dair elimizden geldiğince bilgi vermeye çalışacağız. Her türlü Contribution'a açığız. Kendi tool'larınızı bu wikiyle paylaşmayı unutmayın. 
 
 # Oyunun bulunması
 
@@ -60,6 +70,15 @@ stateDiagram
 <a name="tool-anchor"></a>
 
 Bunun için Wikinin [Tool'lar](Tool'lar) kısmına bakın. Eğer orada aradığınız tool'ları bulamazsanız [kendi Tool](Tool'lar#kendi-toolunu-yazmak) bölümüne bakın. Biraz yazılım bilgisi gerektirmekte olsa da bu tür işlerde çok fazla ihtiyacınız olacağı için yavaş yavaş bu işi öğrenmenizi şiddetle öneririm.
+
+# Oyunun çevirilecek parçalarının çıkartılması
+
+# Oyun fontlarının Türkçe diline uydurulması
+<a name="font-anchor"></a>
+
+Çoğunlukla oyunlarda fontlar [BitMap](Terminoloji#Bitmap)'ler şeklinde barındırılmaktadır. Çoğunlukla Türkçe karakter eklemek için sadece bu görsellerdeki görünüşlerini değiştiririz. Bu dosyalarda çoğunlukla Avrupa dillerinden gelme bazı karakterler bulunmaktadır. Bu karakterleri Türkçe karakterlerle(ğ, ı, ş) değiştirip, oyunu paketlerken metinlerdeki Türkçe karakterleri fontta değiştirdiğiniz Avrupa karakterleriyle değiştirerek oyunda Türkçe karakterleri elde edebilirsiniz. Daha detaylı ve örneklerle açıklamalar için [Assetler](Assetler) sayfasına bakın.
+
+<img width="256" height="256" alt="resim" src="https://github.com/user-attachments/assets/a4327136-94a9-4af7-b522-9d7e13b3e009" />
 
 # Alt notlar
 
