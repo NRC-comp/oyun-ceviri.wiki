@@ -1,3 +1,23 @@
+Genel Tool'lar:
+
+### Metin Editörleri
+
+Visual Studio Code: Hangi oyunu çeviriyor olursanız olun ihtiyacınız olacak *tek* ve **nihai** olan metin editörüdür.
+
+### Hex Editörleri
+
+Eğer belirli bir formatı okumanız veya ona özel bir tool oluşturmanız gerekirse ihtiyacınız olacak bu araçlar dosyaların içini VS Code'un aksine direkt olarak byte'lar halinde gösterir bu da çoğu [isimsiz resim formatlarını](Terminoloji) açıp okuyabilmenizi sağlar.
+
+TODO: Buraya konuyla alâkalı bir örnek koy
+
+[ImHex](https://github.com/WerWolv/ImHex): Ücretsiz, Açık kaynak ve bol özellikli olmasıyla öne çıkan bir editör. Arayüz yapısının epey VS Code'a benzemesiyle alışılması kolay bir editör yapıyor. Üstelik pattern editörü ve Data Processor özellikleri sayesinde farklı bir tool kullanmadan bazı ön gösterim yapabilmesini sağlıyor
+
+[HxD](https://mh-nexus.de/en/hxd/): Ücretsiz olup kapalı kaynak olan bu emektar, büyük ihtimalle en çok kullanılan hex editör olabilir. Arayüzünün Windows XP'den beridir değişmemesinden dolayı kullanırken güneş gözlüğü kullanmanızı öneririm ama bu editör çoğu durumda işinizi görecektir.
+
+[010 Editor](https://www.sweetscape.com/010editor/): Paralı olup, baya özellikle dolu olmasıyla göze çarpan bu editör özellikle resim okumada HxD'den daha iyi iş görüyor.
+
+
+
 Oyun motorlarına özgü tool stack'ler:
 
 # Unreal Engine
@@ -27,6 +47,24 @@ Nintendon't
 # GameBoy Advance
 
 # NDS
+
+## .nds dosyaları
+
+Tüm işlemleri [NDSFactory](https://github.com/Luca1991/NDSFactory) ile yapabilmekteyiz.
+
+### Çıkartma
+
+.nds dosyasını yükleyip aşağıdaki "Extract Everything" ile çıkartın. Sonra FatTools bölmesinden gerekli üç dosyayı seçerek(az önce çıkarttığınız klasördeler) "Extract FAT Data!" tuşuna tıklayıp klasörü(Buraya fazladan dosya eklemeyin sadece bulunan dosyaları değiştirin. Bundan sonra bu klasörden "FAT" diye bahsedilecek) seçiniz.
+
+### Patch'leme/Paketleme
+
+Çeviri işlemi bittikten sonra "FAT Patcher" menüsü üzerinden üzerine yazmak istediğiniz fat_data.bin dosyasını seçin ve "New FAT Files Addr" kısmına FAT klasörünüzün adını yazın, gerekliyse Original fat adresini de girin ve patch'i apply'layın.
+
+<img width="724" height="81" alt="resim" src="https://github.com/user-attachments/assets/9241609f-51e7-4d32-b9da-29284b0d25e9" />
+
+NDS dosyasını oluşturmak için Packer bölmesinden gerekli dosyaları(Unpacker'da çıkarttığınız klasörde olmalılar) yükleyin ve patch'lediğiniz FAT dosyasını da gerekli bölmeye yükleyerek Build işlemini başlatın. İşlem bittikten sonra yamanız hazır olmuş olacak!
+
+
 
 # 3DS
 
