@@ -46,6 +46,10 @@ Platformlara özgü tool stack'ler:
 
 # Nintendon't 
 
+### [Switch Toolbox](https://github.com/KillzXGaming/Switch-Toolbox)
+
+BFRES, BNTX, BFLYT, BFLAN, NUTEXB, XTX, GTX, SARC, BARS, KCL, BFLIM, GFPAK, BEA, AAMP, BYAML/BYML, PTCL, TMPK, PAK / IGA / IGZ (Crash oyunları), BFFNT (sadece dokular), BCRES, BFSHA, BNSH, SHARCFB, SHARC, EFC, PTCL, NUT, MSBT, BFWAV, BFSTM, BCWAV, BCWAV, VGAudio, CSCore, NARC, SP2 (Team Sonic Racing), GFMDL, TEX (3DS), NUSHDB (Switch Namco Shaders), SDF (Snow Drop Engine), NXARC, LZARC, IGA .pak, RARC, GMX (TPHD Models), MKAGPDX .bin Model dosyaları, MKAGPDX .pac Archive dosyaları, ME01 ve SA01 arişivleri, Luigi's Mansion 2: Dark Moon (arşivleri, modeller ve dokular), TPL, TXE, BTI, G1T, CMB (OoT3D, MM3D, LM3DS), CTXB (OoT3D, MM3D, LM3DS), GAR (OoT3D, MM3D, LM3DS), ZSI (OoT3D, MM3D), BinGZ (Hyrule Warriors), PAC (Sonic Forces), GameCube ISO'larını açabilen bu uygulama özellikle Nintendo'nun kendi geliştirdiği oyunlarda çoğunlukla bundan fazlasına ihtiyaç duymazsınız.
+
 ## NES
 
 ## SNES
@@ -53,6 +57,10 @@ Platformlara özgü tool stack'ler:
 ## N64
 
 ## GAMECUBE
+
+### [GameCube FileTools](https://github.com/LagoLunatic/GCFT)
+
+Yaptığı çoğu işi [Switch Toolbox](#Switch-Toolbox) da yapsa da daha az olan o formatlarla uğraşırken daha iyi bir deneyim sunuyor.
 
 ## Wii
 
