@@ -20,7 +20,21 @@ Türkçe sert standardizasyonu olan çok az dilden biridir. Bu standardizasyon �
 
 # Japonca
 
-Çoğunlukla ihtiyaç bile duymayacağınız ama görmezden de gelemeyeceğimiz kadar çok diline özgü oyunun olduğu bir olmasından dolayı burada bulunan bir dil
+Çoğunlukla ihtiyaç bile duymayacağınız ama görmezden de gelemeyeceğimiz kadar çok diline özgü oyunun olduğundan dolayı burada bulunan bir dil
 
 <img width="1061" height="941" alt="resim" src="https://github.com/user-attachments/assets/fbb92585-447b-4050-aba9-d2b1962746bd" />
 
+## Sözlükler
+
+[JapanDict](https://www.japandict.com/): Bilgisayar üzerinde çeviri yapanlara önerim. Eğer kanjinin okunuşunu bilmiyorsanız aşağıdaki resimde de gördüğünüz tuş ile açılan menüden aradığınız kanji'yi çizerek de arayabilirsiniz.
+
+![resim](https://github.com/user-attachments/assets/cf4a2beb-a7b1-42df-8d59-5372c4583cdf width="276"  )
+
+<details>
+<summary>Windows sistemlerde Japonca klavye ayarlama</summary>
+Windows üzerinden Japonca klavye yüklemek için Windows ayarları(Win+I) --> Zaman ve Dil --> Dil --> Tercih edilen diller kısmından Dil ekle penceresinden Japonca'yı aratıp seçerek ilerleyin. Tercihinize göre Dil paketini ve metin okumayı yüklememeyi de tercih edebilirsiniz.
+</details>
+
+[Kanji Study](https://play.google.com/store/apps/details?id=com.lulilanguages.j5KjAnd&hl=tr_TR): 
+
+## Kanji öğrenme uygulamaları
