@@ -14,7 +14,9 @@ TODO: Kullanım talimatları oluştur
 
 ### [Gust tools](https://github.com/VitaSmith/gust_tools)
 
-Bütün koeitecmo oyunların dosyalarını açabilir
+Bütün Koei/Tecmo oyunların dosyalarını açabilir
+
+Exe dosyalarının üzerine bırakılarak kullanılabileceği gibi <gust_utility> <dosya_yolu> ile komut ekranından da kullanılabilir 
 
 gust_pak: .pak dosyasını açar veya paketler.
 
