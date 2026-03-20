@@ -24,17 +24,32 @@ Türkçe sert standardizasyonu olan çok az dilden biridir. Bu standardizasyon �
 
 <img width="1061" height="941" alt="resim" src="https://github.com/user-attachments/assets/fbb92585-447b-4050-aba9-d2b1962746bd" />
 
+## Genel kaynaklar
+
+Ne yazık ki yeterli Türkçe kaynağın bulunmamasından dolayı buradaki çoğu uygulamanın İngilizce olacağını belirtmek isterim. Eğer bu kaynakları çevirmek gibi bir projeniz olursa lütfen buraya da bu projelerinizi eklemeyi unutmayın.
+
+[Tofugu | Saçma derecede detaylı Japonca Rehberi](https://www.tofugu.com/learn-japanese/)
+
+[Nihongo e-na](https://nihongo-e-na.com/eng): Dilin istediğiniz bölümünde çalışmanızı sağlayan bu site baya güzel öğrenim materyalleri sunmaktadır.
+
+## Topluluklar
+
+[r/LearnJapanese](https://www.reddit.com/r/LearnJapanese/)
+
 ## Sözlükler
 
 [JapanDict](https://www.japandict.com/): Bilgisayar üzerinde çeviri yapanlara önerim. Eğer kanjinin okunuşunu bilmiyorsanız aşağıdaki resimde de gördüğünüz tuş ile açılan menüden aradığınız kanji'yi çizerek de arayabilirsiniz.
 
-![resim](https://github.com/user-attachments/assets/cf4a2beb-a7b1-42df-8d59-5372c4583cdf width="276"  )
+<img src="https://github.com/user-attachments/assets/cf4a2beb-a7b1-42df-8d59-5372c4583cdf">
 
 <details>
 <summary>Windows sistemlerde Japonca klavye ayarlama</summary>
 Windows üzerinden Japonca klavye yüklemek için Windows ayarları(Win+I) --> Zaman ve Dil --> Dil --> Tercih edilen diller kısmından Dil ekle penceresinden Japonca'yı aratıp seçerek ilerleyin. Tercihinize göre Dil paketini ve metin okumayı yüklememeyi de tercih edebilirsiniz.
 </details>
 
-[Kanji Study](https://play.google.com/store/apps/details?id=com.lulilanguages.j5KjAnd&hl=tr_TR): 
+[Kanji Study](https://play.google.com/store/apps/details?id=com.mindtwisted.kanjistudy): Mobilde de çeviri yaptığınız zamanlarda kullanmak için bu uygulamayı şiddetle öneririm, herhangi bir internet bağlantısına ihtiyaç olmadan sözlük içi arama yapabilmek büyük bir artı.
 
 ## Kanji öğrenme uygulamaları
+
+[Learn Japanese!](https://play.google.com/store/apps/details?id=com.lulilanguages.j5KjAnd&hl=tr_TR) ve [Kanji Study IOS](https://apps.apple.com/tr/app/learn-japanese-kanji/id1078107994): Kanji öğrenmek için iyi bir uygulama olsa da yeterli örnek vermediği için yetersiz bulmaktayım.
+
