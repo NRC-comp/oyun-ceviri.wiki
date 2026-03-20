@@ -12,7 +12,7 @@ TODO: Kullanım talimatları oluştur
 
 # Gust (Koei/Tecmo) PC oyunları
 
-###[gust_tools](https://github.com/VitaSmith/gust_tools)
+### [gust_tools](https://github.com/VitaSmith/gust_tools)
 
 Bütün koei oyunların dosyalarını açabilir
 
