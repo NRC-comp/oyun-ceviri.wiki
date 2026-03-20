@@ -16,7 +16,7 @@ TODO: Kullanım talimatları oluştur
 
 Bütün Koei/Tecmo oyunların dosyalarını açabilir
 
-Exe dosyalarının üzerine bırakılarak kullanılabileceği gibi `<gust_utility>` `<dosya_yolu>` ile komut ekranından da kullanılabilir 
+Exe dosyalarının üzerine bırakılarak kullanılabileceği gibi `<gust_araç>` `<dosya_yolu>` ile komut ekranından da kullanılabilir 
 
 gust_pak: `.pak` dosyasını açar veya paketler.
 
