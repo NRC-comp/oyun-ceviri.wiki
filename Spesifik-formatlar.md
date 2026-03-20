@@ -14,7 +14,7 @@ TODO: Kullanım talimatları oluştur
 
 ### [gust_tools](https://github.com/VitaSmith/gust_tools)
 
-Bütün koei oyunların dosyalarını açabilir
+Bütün koeitecmo oyunların dosyalarını açabilir
 
 gust_pak: .pak dosyasını açar veya paketler.
 
