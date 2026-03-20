@@ -20,9 +20,15 @@ Türkçe sert standardizasyonu olan çok az dilden biridir. Bu standardizasyon �
 
 # Japonca
 
-Çoğunlukla ihtiyaç bile duymayacağınız ama görmezden de gelemeyeceğimiz kadar çok diline özgü oyunun olduğundan dolayı burada bulunan bir dil
+Çoğunlukla ihtiyaç bile duymayacağınız ama görmezden de gelemeyeceğimiz kadar çok diline özgü oyunun olduğundan dolayı burada bulunan bir dil.
 
 <img width="1061" height="941" alt="resim" src="https://github.com/user-attachments/assets/fbb92585-447b-4050-aba9-d2b1962746bd" />
+
+Şahsi deneyimimle konuşmam gerekirse, bir dili en iyi anlama yolunun o dilde içerikler tüketmek olduğunu düşünüyorum ama bu öylece tüketmekle de bitmiyor. Tükettiğiniz o içerikte öğrendiğiniz şeyleri konuşarak ve yazarak beyninizdeki bağları geliştirmelisiniz. Bu yüzden asla hata yapmaktan çekinmeyin ve eğer etrafta öğrenmek istediğiniz dilde konuşabilecek bir kimseniz yoksa kendinizle konuşmaktan asla çekinmeyin.
+
+## Grammer
+
+[lingq](https://www.lingq.com/tr/grammar-resource/japanese/)
 
 ## Genel kaynaklar
 
