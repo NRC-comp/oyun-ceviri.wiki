@@ -42,10 +42,15 @@ buradan pack tıklarsanız geri paketleyecektir ama önemli bir sorun vardır bu
 
 ## Ren'py
 
+### [Translator++](https://dreamsavior.net/)
+
 ## Rpg maker
 
+### [Translator++](https://dreamsavior.net/)
 
-Platformlara özgü tool stack'ler:
+
+
+# Platformlara özgü tool stack'ler:
 
 # Nintendon't 
 
