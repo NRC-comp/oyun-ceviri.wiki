@@ -1,5 +1,21 @@
 # İngilizce
 
+## Sözlükler
+
+[Tureng Sözlük](https://tureng.com/tr/turkce-ingilizce/): Çoğunlukla aradığınızı bulabileceğiniz bir sözlük
+
+[Cambridge Sözlük](https://dictionary.cambridge.org/tr/): Tureng'e göre daha detaylı olan bu sözlük daha spesifik durumlarda ihtiyaç duyabilirsiniz
+
+[Urban Sözlüğü](https://www.urbandictionary.com/): Çoğunlukla argo terimler için kullanabileceğiniz bu sözlüğe daha çok İngilizce Fan çevirileri çevirirken ihtiyaç duyabilirsiniz.
+
+## Gramer
+
+[Dersimiz İngilizce](https://dersimizingilizce.com/gramer-grammer-ingilizce-gramer.html)
+
+## Vocabulary
+
+Vocab öğrenmek için çoğunlukla önerim direkt İngilizce içerikler tüketmenizdir. Önünüze gelen bütün içeriklere saldırmalısınız bu İngilizce dublaj ve alt yazılı filmler ve diziler olur, kitaplar, oyunlar ve hatta müzikler bile elinizde ne olursa olsun gördüğünüz her içeriği tüketip bilmediğiniz kelimeleri araştırıp bunlarla kendiniz cümleler kurmaya çalışın.
+
 # Türkçe
 
 Orijinal dili anlamak kadar çevirdiğiniz dili anlamak da önemlidir. Tabii ilk gereksinimizi karşıladığınızı öngörerek burada çoğunlukla Edebiyat dersinde uyuya kaldığınız için veya kullanmaya kullanmaya artık unuttuğunuz bazı kuralın üzerinden geçmenizi sağlamaktan daha fazla pek bir şey öneremeyeceğim.
