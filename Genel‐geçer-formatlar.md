@@ -24,8 +24,6 @@ TODO: Buraya konuyla alâkalı bir örnek koy
 
 ## Unreal Engine
 
-## Ren'py
-
 ## Unity
 
 ## Godot
@@ -42,6 +40,9 @@ Ve hangi değişiklik yapılacaksa yapılır ondan sonra bu dosyayı geri paketl
 
 buradan pack tıklarsanız geri paketleyecektir ama önemli bir sorun vardır buda oyunun hangi godot sürümü ile yapıldığını bilmeniz lazım yoksa çeviriniz çalışmaz onun için bir sürü deneme yanılma yapmanınız gerekebilir
 
+## Ren'py
+
+## Rpg maker
 
 
 Platformlara özgü tool stack'ler:
