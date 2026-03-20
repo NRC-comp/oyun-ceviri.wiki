@@ -24,7 +24,7 @@ TODO: Buraya konuyla alâkalı bir örnek koy
 
 [GARBro](https://github.com/morkt/GARbro?tab=readme-ov-file): Eğer bir visual novel(görsel roman) çevirmeyi planlıyorsanız ihtiyaç duyabileceğiniz çoğu formatı açabilmektedir.
 
-[Kuriimu2](https://github.com/FanTranslatorsInternational/Kuriimu2/): Sonradan geliştirilebilir haliyle baya işlevli bir araç
+[Kuriimu2](https://github.com/FanTranslatorsInternational/Kuriimu2/): Sonradan geliştirilebilir plugin sistemiyle baya işlevli bir araç
 
 # Oyun motorlarına özgü tool stack'ler:
 
