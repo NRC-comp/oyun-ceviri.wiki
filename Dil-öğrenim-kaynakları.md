@@ -38,10 +38,6 @@ Ne yazık ki yeterli Türkçe kaynağın bulunmamasından dolayı buradaki çoğ
 
 [Nihongo e-na](https://nihongo-e-na.com/eng): Dilin istediğiniz bölümünde çalışmanızı sağlayan bu site baya güzel öğrenim materyalleri sunmaktadır.
 
-## Topluluklar
-
-[r/LearnJapanese](https://www.reddit.com/r/LearnJapanese/)
-
 ## Sözlükler
 
 [JapanDict](https://www.japandict.com/): Bilgisayar üzerinde çeviri yapanlara önerim. Eğer kanjinin okunuşunu bilmiyorsanız aşağıdaki resimde de gördüğünüz tuş ile açılan menüden aradığınız kanji'yi çizerek de arayabilirsiniz.
@@ -59,3 +55,11 @@ Windows üzerinden Japonca klavye yüklemek için Windows ayarları(Win+I) --> Z
 
 [Learn Japanese!](https://play.google.com/store/apps/details?id=com.lulilanguages.j5KjAnd&hl=tr_TR) ve [Kanji Study IOS](https://apps.apple.com/tr/app/learn-japanese-kanji/id1078107994): Kanji öğrenmek için iyi bir uygulama olsa da yeterli örnek vermediği için yetersiz bulmaktayım.
 
+
+## Topluluklar
+
+[r/LearnJapanese](https://www.reddit.com/r/LearnJapanese/)
+
+## Youtube kanalları
+
+[Maruhi Akademi](https://www.youtube.com/@maruhiacademy/videos): Özellikle eski videoları dilin temellerini anlamak için gerçekten güzel bir çimento hazırlıyor.
