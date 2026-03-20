@@ -16,11 +16,13 @@ TODO: Buraya konuyla alâkalı bir örnek koy
 
 [010 Editor](https://www.sweetscape.com/010editor/): Paralı olup, baya özellikle dolu olmasıyla göze çarpan bu editör özellikle resim okumada HxD'den daha iyi iş görüyor.
 
-[GARBro](https://github.com/morkt/GARbro?tab=readme-ov-file): Eğer bir visual novel(görsel roman) çevirmeyi planlıyorsanız ihtiyaç duyabileceğiniz çoğu formatı açabilmektedir.
-
 ### Resim görüntüleyici/Çıkartıcılar
 
 [ImageHeat](https://github.com/bartlomiejduda/ImageHeat/): Var olmuş *neredeyse* tüm şifrelenmemiş resim formatlarını açabilen o program
+
+### Arşiv çıkartıcılar
+
+[GARBro](https://github.com/morkt/GARbro?tab=readme-ov-file): Eğer bir visual novel(görsel roman) çevirmeyi planlıyorsanız ihtiyaç duyabileceğiniz çoğu formatı açabilmektedir.
 
 # Oyun motorlarına özgü tool stack'ler:
 
