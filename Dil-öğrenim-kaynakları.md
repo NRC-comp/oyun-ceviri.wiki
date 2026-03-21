@@ -44,7 +44,9 @@ Türkçe sert standardizasyonu olan çok az dilden biridir. Bu standardizasyon �
 
 ## Grammer
 
-[lingq](https://www.lingq.com/tr/grammar-resource/japanese/)
+[lingq](https://www.lingq.com/tr/grammar-resource/japanese/): Yeterince içerik barındırmasa da kendi dilimizde iyi bir temel oluşturuyor.
+
+[Tofugu | Gramer](https://tofugu.com/japanese-grammar/): İngilizce olsa da dilin bütün dilbigisini kapsayan bu site cidden iyi anlatıma sahip.
 
 ## Genel kaynaklar
 
