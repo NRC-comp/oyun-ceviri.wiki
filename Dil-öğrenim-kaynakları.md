@@ -58,7 +58,7 @@ Ne yazık ki yeterli Türkçe kaynağın bulunmamasından dolayı buradaki çoğ
 
 [JapanDict](https://www.japandict.com/): Bilgisayar üzerinde çeviri yapanlara önerim. Eğer kanjinin okunuşunu bilmiyorsanız aşağıdaki resimde de gördüğünüz tuş ile açılan menüden aradığınız kanji'yi çizerek de arayabilirsiniz.
 
-[Jisho](https://jisho.org/): JapanDict'e göre biraz geride kalsa da(arayüz ve örnek metinler) özellikle metin okuma asistanı sayesinde dile daha alışamayanlar için daha önerilebilir bir sözlük olmasını sağlıyor. 
+[Jisho](https://jisho.org/): JapanDict'e göre biraz geride kalsa da(arayüz ve örnek metinler) özellikle çizerek arama özelliğinin JapanDict'e göre daha iyi çalışması ve metin okuma asistanı sayesinde dile daha alışamayanlar için daha önerilebilir bir sözlük olmasını sağlıyor. 
 
 <img src="https://github.com/user-attachments/assets/cf4a2beb-a7b1-42df-8d59-5372c4583cdf">
 
