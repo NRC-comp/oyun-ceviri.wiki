@@ -2,15 +2,68 @@ A
 
 # Persona oyunları
 
+### [CriPakTools](https://github.com/wmltogether/CriPakTools/releases/tag/v20190920): Bütün Persona CPK Dosyalarını açabilmektedir. 
+
+## Persona 1
+
+Oyun metinleri çoğunlukla `PSP_GAME\USRDIR\pack\talk` içinde olsa da bazı metinler yan klasördeki dosyalarda bulunmakta.
+
+### Dokular/Sesler
+
+Oyunun encoding yönteminden dolayı ingilizce hariç bir formatı desteklemediğini unutmayın.
+
+[küçük harfli .bin Dosyaları](https://gamebanana.com/tools/7459)
+
+## Persona 2
+
+Bu iki oyunun orjinalleri yerine PSP versiyonları bariz bir şekilde daha iyi olduğu için(Özellikle P2 sin ve punishment) PSP versiyonları üzerinden anlatılacaktır.
+
+### BNP dosyaları
+
+Ne yazık ki bu format için herhangi bir uygulama bulunmamaktadır. Bu sebeple kendiniz bir tool yazmalısınız.
+
+### Doku düzenleme
+
+Oyun fontları `syscg.BIN` içinde .gim formatında barındırmaktadır.
+
+Konuyla alakalı [Tutorial](https://gamebanana.com/tuts/19208) buradadır.
+
 ## Persona 3/4/5
+
+Persona 3 Portable'dan sonrasında çıkan tüm Persona oyunlarında(Persona 3 Portable, Persona 4 Golden, Persona Q, Persona 4 Dancing All Night, Persona 5, Persona 3 Dancing Moon Night, Persona 5 Dancing Star Night, Persona Q2) .CPK dosyaları kullanılmakta.
+
+### [CriFsV2Lib Reloaded](https://github.com/Sewer56/CriFsV2Lib)
+
+Uygulama arayüzü şu şekildedir.
+![alt text](image-3.png)
+
+1. Çıkartmak istediğiniz `CPK` dosyasını uygulamaya doğru taşıyın.
+2. Sağ tıklayarak `Extract All` tercihini seçin. 
+3. Boş bir klasör seçerek dosyayı çıkartın.
+
+<details>
+<summary>P4G Switch versiyonunda sıkıntısız bir şekilde çalıştığında dosya yapısı şu şekilde olmalıdır.</summary>
+
+![alt text](image.png)
+
+Bu yapının oyunun platformuna göre değişebileceğini unutmayın. Yani, Switch versiyonu bu şekildeyken PC versiyonunda değişiklikler olabilir.
+</details>
 
 ### [Persona GUI Editor](https://github.com/Meloman19/PersonaEditor)
 
-Modern Persona oyunlarında kullanılan FNT, SPR, BMD ve MSG gibi formatları açmakta kullanılmaktadır.
+Modern Persona oyunlarında kullanılan FNT, SPR, BMD ve MSG gibi formatları açmakta kullanılmaktadır. Uygulamanın arayüzü şu şekildedir:
+![alt text](image-1.png)
 
-TODO: Kullanım talimatları oluştur
+1. Düzenlemek istediğiniz dosyayı uygulamaya doğru taşıyarak açın
+2. Örneğin `field/script/comu00.bf` dosyasını açıp menüden dosyayı genişletin(dosya ismine sağ tıklayın veya üçgen ikonuna tıklayın)
+3. BMD ile biten dosyaya iki kere tıklayarak dosyayı açın, ekran şu şekilde gözükmelidir
+![alt text](image-2.png)
+4. Düzenlemek istediğiniz dosyanın doğru olduğundan emin olduktan sonra `Enable Edit` tikini onaylayarak değişikliğinizi gerçekleştirerek dosyanızı kaydedin.
+5. Değişikliklerinizi kontrol etmek için [Mod-Compendium](https://github.com/tge-was-taken/Mod-Compendium) kullanabilirsiniz. Ya da Çıkartırken yaptığınız adımları tersten patchleyebilirsiniz. Bu .cpk dosyası hem pc, hem vita hem de switchde modlanabilmek için kullanılabilir.
 
-# Gust (Koei/Tecmo) PC oyunları
+# Gust (Koei/Tecmo) oyunları
+
+## PC oyunları
 
 ### [Gust tools](https://github.com/VitaSmith/gust_tools)
 
