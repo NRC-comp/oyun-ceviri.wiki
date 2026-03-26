@@ -98,7 +98,7 @@ Tüm işlemleri [NDSFactory](https://github.com/Luca1991/NDSFactory) ile yapabil
 
 Çeviri işlemi bittikten sonra "FAT Patcher" menüsü üzerinden üzerine yazmak istediğiniz fat_data.bin dosyasını seçin ve "New FAT Files Addr" kısmına FAT klasörünüzün adını yazın, gerekliyse Original fat adresini de girin ve patch'i apply'layın.
 
-<img width="724" height="81" alt="resim" src="https://github.com/user-attachments/assets/9241609f-51e7-4d32-b9da-29284b0d25e9" />
+<img  alt="resim" src="https://github.com/user-attachments/assets/9241609f-51e7-4d32-b9da-29284b0d25e9" />
 
 NDS dosyasını oluşturmak için Packer bölmesinden gerekli dosyaları(Unpacker'da çıkarttığınız klasörde olmalılar) yükleyin ve patch'lediğiniz FAT dosyasını da gerekli bölmeye yükleyerek Build işlemini başlatın. İşlem bittikten sonra yamanız hazır olmuş olacak!
 
@@ -121,7 +121,7 @@ NDS dosyasını oluşturmak için Packer bölmesinden gerekli dosyaları(Unpacke
 
 ### Patchleme
 
-[UMDGen](https://romhacking.net/utilities/1218/)
+[UMDGen](https://romhacking.net/utilities/1218/): PSP ISO dosyalarını hem çıkartabilen hem de patch'leyebilen bir araçtır
 
 ## PS Vita
 
