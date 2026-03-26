@@ -102,11 +102,12 @@ Tüm işlemleri [NDSFactory](https://github.com/Luca1991/NDSFactory) ile yapabil
 
 NDS dosyasını oluşturmak için Packer bölmesinden gerekli dosyaları(Unpacker'da çıkarttığınız klasörde olmalılar) yükleyin ve patch'lediğiniz FAT dosyasını da gerekli bölmeye yükleyerek Build işlemini başlatın. İşlem bittikten sonra yamanız hazır olmuş olacak!
 
-
-
 ## 3DS
 
 ## Switch
+
+### [Switch Toolbox](https://github.com/KillzXGaming/Switch-Toolbox)
+Üstte de belirtildiği gibi çoğu modern nintendo formatını açabilmektedir. Çoğunlukla bu program aradığınız formatı açabilmektedir
 
 # PlayStation
 
@@ -117,6 +118,10 @@ NDS dosyasını oluşturmak için Packer bölmesinden gerekli dosyaları(Unpacke
 ## PS3
 
 ## PS Portable
+
+### Patchleme
+
+[UMDGen](https://romhacking.net/utilities/1218/)
 
 ## PS Vita
 

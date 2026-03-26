@@ -1,5 +1,3 @@
-A
-
 # Persona oyunları
 
 ### [CriPakTools](https://github.com/wmltogether/CriPakTools/releases/tag/v20190920): Bütün Persona CPK Dosyalarını açabilmektedir. 
