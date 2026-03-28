@@ -81,3 +81,6 @@ gust_enc: `.e` dosyasını açar veya paketler.
 
 gust_ebm: `.ebm` dosyasını editlenebilen bir JSON dosyasına dönüştürür.
 
+# Minecraft mod çevirisi
+
+
