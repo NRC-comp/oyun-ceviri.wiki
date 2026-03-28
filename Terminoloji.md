@@ -1,5 +1,12 @@
+# Nâmlı Formatlar
+JPEG, PNG veya BMP gibi genel geçer resim formatlar
+
 # İsimsiz Formatlar
 JPEG, PNG veya BMP gibi genel geçer resim formatlarından olmayan, çoğunlukla bir motora, konsola ya da firmaya özel olan formatlar
+
+# Yerelleştirme platformu
+
+Crowdin ve Lokalise gibi çeviriye yardımcı olan yazılımlar.
 
 # Format yapıları
 

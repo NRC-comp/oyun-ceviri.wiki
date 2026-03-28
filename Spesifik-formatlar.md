@@ -84,3 +84,16 @@ gust_ebm: `.ebm` dosyasını editlenebilen bir JSON dosyasına dönüştürür.
 # Minecraft modları
 # Paradox oyunları
 
+# Fallout oyunları
+
+## MSG Metin formatı
+
+Bu dosyalar aslen sadece txt dosyalarıdır. VSCode ile direkt düzenlenebilir.
+
+## FRM Resim formatları
+
+### [Fallout FRM wikisi](https://fallout.wiki/wiki/FRM_File_Format) 
+FRM formatının yapısını açıklayan sayfa 
+
+### [FRM Converter](https://moddb.com/downloads/fallout2-frm-converter-v-20)
+FRM formatını nâmlı formatlarına dönüştüren bir uygulama
