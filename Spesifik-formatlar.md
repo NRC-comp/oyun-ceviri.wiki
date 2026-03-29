@@ -89,6 +89,10 @@ gust_ebm: `.ebm` dosyasını editlenebilen bir JSON dosyasına dönüştürür.
 
 # Paradox oyunları
 
+## Europa Engine oyunları (EU, EU2, HOI, VIC, CK, HOI2)
+
+TODO:
+
 ## Clausewitz oyunları (EU3, HOI3, VIC2, CK2, EU4, HOI4, STELLARIS, I:R, CK3, VIC3, EU5)
 
 Bu oyunların hepsi Paradox Development Studio'nun geliştirdiği Clauswitz motorunu kullandığı için çeviri yapması gerçekten çok kolaydır. Oyun klasörü içerisindeki yml dosyalarını kopyalayarak bir mod oluşturabilirsiniz.
