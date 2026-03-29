@@ -82,18 +82,37 @@ gust_enc: `.e` dosyasını açar veya paketler.
 gust_ebm: `.ebm` dosyasını editlenebilen bir JSON dosyasına dönüştürür.
 
 # Minecraft modları
+
+## .jar dosyaları
+
+
+
 # Paradox oyunları
+
+## Clausewitz oyunları (EU3, HOI3, VIC2, CK2, EU4, HOI4, STELLARIS, I:R, CK3, VIC3, EU5)
+
+Bu oyunların hepsi Paradox Development Studio'nun geliştirdiği Clauswitz motorunu kullandığı için çeviri yapması gerçekten çok kolaydır. Oyun klasörü içerisindeki yml dosyalarını kopyalayarak bir mod oluşturabilirsiniz.
 
 # Fallout oyunları
 
-## MSG Metin formatı
+## Fallout 1/2
+
+### MASTER.DAT dosyası
+
+Ne kadar gog versiyonunda direkt oyun klasörü içinde bazı dosyalar olsa da(ve bunları da düzenlemeniz gerekse de) bunlar bazı düzeltmeler, asıl çevirilecek dosyalar `MASTER.DAT` arşivi içindedir. 
+
+#### [Fallout_DAT2](https://github.com/sfall-team/Fallout_DAT2)
+
+Bu terminal uygulaması ile `.DAT` dosyalarını çıkartabiliyorsunuz. Ancak çıkardığınız klasöre dikkat edin! 
+
+### MSG Metin formatı
 
 Bu dosyalar aslen sadece txt dosyalarıdır. VSCode ile direkt düzenlenebilir.
 
-## FRM Resim formatları
+### FRM Resim formatları
 
-### [Fallout FRM wikisi](https://fallout.wiki/wiki/FRM_File_Format) 
+#### [Fallout FRM wikisi](https://fallout.wiki/wiki/FRM_File_Format) 
 FRM formatının yapısını açıklayan sayfa 
 
-### [FRM Converter](https://moddb.com/downloads/fallout2-frm-converter-v-20)
+#### [FRM Converter](https://moddb.com/downloads/fallout2-frm-converter-v-20)
 FRM formatını nâmlı formatlarına dönüştüren bir uygulama
