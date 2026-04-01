@@ -85,7 +85,7 @@ gust_ebm: `.ebm` dosyasını editlenebilen bir JSON dosyasına dönüştürür.
 
 ## .jar dosyaları
 
-
+.jar dosyalarını bir zip archiver(7-zip önerilir) lang klasörü `assets/mod-adı/lang` içinde genellikle tr_tr.json içindedir. `i18n.zip` içinde de olabiliyor. 
 
 # Paradox oyunları
 
@@ -120,3 +120,11 @@ FRM formatının yapısını açıklayan sayfa
 
 #### [FRM Converter](https://moddb.com/downloads/fallout2-frm-converter-v-20)
 FRM formatını nâmlı formatlarına dönüştüren bir uygulama
+
+# Tales of oyunları 
+
+## Unity oyunları (Xillia, Xillia 2, Zestiria, Berseria ve Graces f Remastered)
+
+### [Tales of Tools](https://github.com/DaZombieKiller/TalesOfTools)
+
+Yeterince dökümantasyonu bulunmadığı için kullanımı zor olsa da kullanılabilir bir araç.
